@@ -1,0 +1,75 @@
+{
+  "platform": "Darwin-25.2.0-arm64-arm-64bit-Mach-O",
+  "corpus_sha256": "2b49720ec4d78c3c9fabaee6e4179a5e997302b3a70029f30f2d582218c024a8",
+  "repeat": 2,
+  "order": 5,
+  "training": {
+    "1": {
+      "seconds": 3.859772833999159,
+      "peak_bytes": 495747072,
+      "runs": 3
+    },
+    "4": {
+      "seconds": 3.147199458999239,
+      "peak_bytes": 503300096,
+      "runs": 3
+    }
+  },
+  "scoring": {
+    "base": {
+      "bytes": 410356187,
+      "cli_s": 1.2037982500005455,
+      "cli_peak_bytes": 434683904,
+      "load_s": 0.182057292,
+      "text_tokens_s": 2903047,
+      "id_tokens_s": 3759408,
+      "batch_id_tokens_s": null,
+      "tokens": 2898760,
+      "oov": 251976,
+      "perplexity": 1578.635573177822
+    },
+    "sorted-f32": {
+      "compile_s": 2.9003158750019793,
+      "compile_peak_bytes": 1227489280,
+      "bytes": 746864635,
+      "cli_s": 0.8033039580004697,
+      "cli_peak_bytes": 750321664,
+      "load_s": 0.274664834,
+      "text_tokens_s": 5937596,
+      "id_tokens_s": 5252481,
+      "batch_id_tokens_s": 9164576,
+      "tokens": 2898760,
+      "oov": 251976,
+      "perplexity": 1578.6356093841666
+    },
+    "probing-f32": {
+      "compile_s": 2.9628478340018773,
+      "compile_peak_bytes": 1257078784,
+      "bytes": 776476783,
+      "cli_s": 0.799482333000924,
+      "cli_peak_bytes": 779960320,
+      "load_s": 0.301892792,
+      "text_tokens_s": 6112170,
+      "id_tokens_s": 5178981,
+      "batch_id_tokens_s": 9651228,
+      "tokens": 2898760,
+      "oov": 251976,
+      "perplexity": 1578.6356093841666
+    },
+    "probing-q16": {
+      "compile_s": 2.9578383330008364,
+      "compile_peak_bytes": 1132429312,
+      "bytes": 652149129,
+      "cli_s": 0.7655664580015582,
+      "cli_peak_bytes": 655622144,
+      "load_s": 0.263156583,
+      "text_tokens_s": 6028842,
+      "id_tokens_s": 5233774,
+      "batch_id_tokens_s": 9637774,
+      "tokens": 2898760,
+      "oov": 251976,
+      "perplexity": 1578.6079436600169
+    }
+  },
+  "snapshot_sha256": "f581c3aafc8f8cf570bc7e7c6e624017711b2808f0084f2f45472ef655867521"
+}

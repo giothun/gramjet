@@ -1,0 +1,158 @@
+{
+  "platform": "Linux x86_64",
+  "processor": "Intel Xeon Gold 6338",
+  "order": 5,
+  "passes": 7,
+  "test_sha256": "4cfd5769f27247d30e83588bf1aafe2101d4b367e4f80ff31a61b0bc9c1d2e37",
+  "results": {
+    "automaton": {
+      "tokens": 2898760,
+      "perplexity": 1578.6356093841302,
+      "ns_per_token": 369.003,
+      "tokens_s": 2710004,
+      "counters": null,
+      "bytes": 776476783,
+      "trials_ns": [
+        392.387,
+        369.003,
+        368.487
+      ],
+      "perf_stat": {
+        "branch": [
+          "19399567134;;cycles:u;7345337102;100.00;;",
+          "4371512556;;instructions:u;7345337102;100.00;0.23;insn per cycle",
+          "210224674;;cache-references:u;7345337102;100.00;;",
+          "147135431;;cache-misses:u;7345337102;100.00;69.990;of all cache refs",
+          "934402296;;branches:u;7345337102;100.00;;",
+          "41679633;;branch-misses:u;7345337102;100.00;4.46;of all branches"
+        ],
+        "stalls": [
+          "19891533561;;cycles:u;7562029999;100.00;;",
+          "4371512406;;instructions:u;7562029999;100.00;0.22;insn per cycle",
+          "16682424320;;cycle_activity.stalls_total:u;7562029999;100.00;;",
+          "16335835051;;cycle_activity.stalls_mem_any:u;7562029999;100.00;;",
+          "1836276921;;idq_uops_not_delivered.core:u;7562029999;100.00;;"
+        ]
+      }
+    },
+    "global": {
+      "tokens": 2898760,
+      "perplexity": 1578.6356093841302,
+      "ns_per_token": 152.804,
+      "tokens_s": 6544350,
+      "counters": null,
+      "bytes": 865071707,
+      "trials_ns": [
+        153.894,
+        150.233,
+        152.804
+      ],
+      "perf_stat": {
+        "branch": [
+          "7928826118;;cycles:u;3024475390;100.00;;",
+          "6512666063;;instructions:u;3024475390;100.00;0.82;insn per cycle",
+          "163942849;;cache-references:u;3024475390;100.00;;",
+          "108623810;;cache-misses:u;3024475390;100.00;66.257;of all cache refs",
+          "885303219;;branches:u;3024475390;100.00;;",
+          "20832837;;branch-misses:u;3024475390;100.00;2.35;of all branches"
+        ],
+        "stalls": [
+          "7828340911;;cycles:u;2984746484;100.00;;",
+          "6512666023;;instructions:u;2984746484;100.00;0.83;insn per cycle",
+          "4447508532;;cycle_activity.stalls_total:u;2984746484;100.00;;",
+          "4085117335;;cycle_activity.stalls_mem_any:u;2984746484;100.00;;",
+          "1613038981;;idq_uops_not_delivered.core:u;2984746484;100.00;;"
+        ]
+      }
+    },
+    "global_no_prefetch": {
+      "tokens": 2898760,
+      "perplexity": 1578.6356093841302,
+      "ns_per_token": 170.593,
+      "tokens_s": 5861915,
+      "counters": null,
+      "bytes": 865071707,
+      "trials_ns": [
+        170.593,
+        172.463,
+        164.5
+      ],
+      "perf_stat": {
+        "branch": [
+          "9465633713;;cycles:u;3604558340;100.00;;",
+          "6230485081;;instructions:u;3604558340;100.00;0.66;insn per cycle",
+          "149336173;;cache-references:u;3604558340;100.00;;",
+          "104680545;;cache-misses:u;3604558340;100.00;70.097;of all cache refs",
+          "850977831;;branches:u;3604558340;100.00;;",
+          "21021311;;branch-misses:u;3604558340;100.00;2.47;of all branches"
+        ],
+        "stalls": [
+          "9005307213;;cycles:u;3434565027;100.00;;",
+          "6230484902;;instructions:u;3434565027;100.00;0.69;insn per cycle",
+          "5634599877;;cycle_activity.stalls_total:u;3434565027;100.00;;",
+          "5397962343;;cycle_activity.stalls_mem_any:u;3434565027;100.00;;",
+          "1402019094;;idq_uops_not_delivered.core:u;3434565027;100.00;;"
+        ]
+      }
+    },
+    "global_q16": {
+      "tokens": 2898760,
+      "perplexity": 1578.6079436600169,
+      "ns_per_token": 149.131,
+      "tokens_s": 6705517,
+      "counters": null,
+      "bytes": 695160667,
+      "trials_ns": [
+        149.131,
+        146.117,
+        150.983
+      ],
+      "perf_stat": {
+        "branch": [
+          "8143661075;;cycles:u;3139408226;100.00;;",
+          "7143493678;;instructions:u;3139408226;100.00;0.88;insn per cycle",
+          "149122821;;cache-references:u;3139408226;100.00;;",
+          "102258613;;cache-misses:u;3139408226;100.00;68.573;of all cache refs",
+          "992280682;;branches:u;3139408226;100.00;;",
+          "18474013;;branch-misses:u;3139408226;100.00;1.86;of all branches"
+        ],
+        "stalls": [
+          "8022145282;;cycles:u;3065340112;100.00;;",
+          "7143492846;;instructions:u;3065340112;100.00;0.89;insn per cycle",
+          "4745591592;;cycle_activity.stalls_total:u;3065340112;100.00;;",
+          "4215709479;;cycle_activity.stalls_mem_any:u;3065340112;100.00;;",
+          "1458089480;;idq_uops_not_delivered.core:u;3065340112;100.00;;"
+        ]
+      }
+    },
+    "kenlm_probing": {
+      "tokens": 2898760,
+      "perplexity": 1578.63562346,
+      "ns_per_token": 178.963577875,
+      "tokens_s": 5587729,
+      "bytes": 815391554,
+      "trials_ns": [
+        180.263999089,
+        178.963577875,
+        173.325679946
+      ],
+      "perf_stat": {
+        "branch": [
+          "9725721118;;cycles:u;3757416486;100.00;;",
+          "4317941383;;instructions:u;3757416486;100.00;0.44;insn per cycle",
+          "212722576;;cache-references:u;3757416486;100.00;;",
+          "162143264;;cache-misses:u;3757416486;100.00;76.223;of all cache refs",
+          "527896534;;branches:u;3757416486;100.00;;",
+          "33881261;;branch-misses:u;3757416486;100.00;6.42;of all branches"
+        ],
+        "stalls": [
+          "9557866862;;cycles:u;3717598432;100.00;;",
+          "4317941260;;instructions:u;3717598432;100.00;0.45;insn per cycle",
+          "5816571577;;cycle_activity.stalls_total:u;3717598432;100.00;;",
+          "5519908215;;cycle_activity.stalls_mem_any:u;3717598432;100.00;;",
+          "2569003094;;idq_uops_not_delivered.core:u;3717598432;100.00;;"
+        ]
+      }
+    }
+  }
+}

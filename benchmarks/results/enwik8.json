@@ -1,0 +1,56 @@
+{
+  "sha256": "2b49720ec4d78c3c9fabaee6e4179a5e997302b3a70029f30f2d582218c024a8",
+  "platform": "Darwin-25.2.0-arm64-arm-64bit-Mach-O",
+  "order": 5,
+  "runs": 1,
+  "repeat": 2,
+  "workers": 1,
+  "train_lines": 826038,
+  "held_out_lines": 91782,
+  "models": {
+    "text-utils": {
+      "bytes": 410356187,
+      "train_s": 17.022132958998554,
+      "train_peak_bytes": 588038144,
+      "score_s": 1.4670429999969201,
+      "score_peak_bytes": 434667520,
+      "tokens_per_s": 1975920,
+      "tokens": 2898760,
+      "oov": 251976,
+      "perplexity": 1578.63557318
+    },
+    "trie": {
+      "bytes": 441991376,
+      "train_s": 28.236691458005225,
+      "train_peak_bytes": 1299775488,
+      "score_s": 0.7478128750008182,
+      "score_peak_bytes": 425508864,
+      "tokens_per_s": 3876317,
+      "tokens": 2898760,
+      "oov": 251976,
+      "perplexity": 1578.635588411627
+    },
+    "probing": {
+      "bytes": 815391554,
+      "train_s": 21.957072542001697,
+      "train_peak_bytes": 1299775488,
+      "score_s": 0.4640794580009242,
+      "score_peak_bytes": 798867456,
+      "tokens_per_s": 6246258,
+      "tokens": 2898760,
+      "oov": 251976,
+      "perplexity": 1578.635588411627
+    },
+    "trie-q8": {
+      "bytes": 270615599,
+      "train_s": 29.737061875002837,
+      "train_peak_bytes": 1299775488,
+      "score_s": 0.7163575000013225,
+      "score_peak_bytes": 254115840,
+      "tokens_per_s": 4046527,
+      "tokens": 2898760,
+      "oov": 251976,
+      "perplexity": 1576.3069962137215
+    }
+  }
+}

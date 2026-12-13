@@ -1,0 +1,23 @@
+{
+  "sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "platform": "Darwin-25.2.0-arm64-arm-64bit-Mach-O",
+  "order": 5,
+  "runs": 3,
+  "repeat": 50,
+  "workers": 4,
+  "train_lines": 29499,
+  "held_out_lines": 3278,
+  "models": {
+    "text-utils": {
+      "bytes": 6191654,
+      "train_s": 0.04545558400059235,
+      "train_peak_bytes": 19906560,
+      "score_s": 0.03178170799947111,
+      "score_peak_bytes": 9846784,
+      "tokens_per_s": 34395571,
+      "tokens": 1093150,
+      "oov": 103300,
+      "perplexity": 534.95448131
+    }
+  }
+}

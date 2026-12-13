@@ -1,0 +1,87 @@
+{
+  "platform": "Darwin-25.2.0-arm64-arm-64bit-Mach-O",
+  "test_sha256": "4cfd5769f27247d30e83588bf1aafe2101d4b367e4f80ff31a61b0bc9c1d2e37",
+  "passes": 7,
+  "results": {
+    "automaton": {
+      "tokens": 2898760,
+      "perplexity": 1578.6356093841302,
+      "ns_per_token": 196.511,
+      "tokens_s": 5088763,
+      "counters": {
+        "instructions_per_token": 191.611,
+        "cycles_per_token": 854.626,
+        "ipc": 0.224
+      },
+      "bytes": 776476783,
+      "trials_ns": [
+        241.647,
+        194.274,
+        196.511
+      ]
+    },
+    "global": {
+      "tokens": 2898760,
+      "perplexity": 1578.6356093841302,
+      "ns_per_token": 56.892,
+      "tokens_s": 17577142,
+      "counters": {
+        "instructions_per_token": 282.424,
+        "cycles_per_token": 227.816,
+        "ipc": 1.24
+      },
+      "bytes": 865071707,
+      "trials_ns": [
+        61.725,
+        56.892,
+        54.663
+      ]
+    },
+    "global_no_prefetch": {
+      "tokens": 2898760,
+      "perplexity": 1578.6356093841302,
+      "ns_per_token": 60.629,
+      "tokens_s": 16493789,
+      "counters": {
+        "instructions_per_token": 268.861,
+        "cycles_per_token": 240.931,
+        "ipc": 1.116
+      },
+      "bytes": 865071707,
+      "trials_ns": [
+        61.791,
+        60.629,
+        57.937
+      ]
+    },
+    "global_q16": {
+      "tokens": 2898760,
+      "perplexity": 1578.6079436600169,
+      "ns_per_token": 59.68,
+      "tokens_s": 16756145,
+      "counters": {
+        "instructions_per_token": 306.656,
+        "cycles_per_token": 237.204,
+        "ipc": 1.293
+      },
+      "bytes": 695160667,
+      "trials_ns": [
+        59.815,
+        59.68,
+        57.419
+      ]
+    },
+    "kenlm_probing": {
+      "tokens": 2898760,
+      "perplexity": 1578.63557604,
+      "ns_per_token": 76.6073538341,
+      "tokens_s": 13053577,
+      "bytes": 815391554,
+      "trials_ns": [
+        79.2275262526,
+        76.6073538341,
+        75.1431788075
+      ]
+    }
+  }
+}

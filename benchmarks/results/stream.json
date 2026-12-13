@@ -1,0 +1,6 @@
+{
+  "input_bytes": 2147483648,
+  "train_s": 4.133569208999688,
+  "train_peak_bytes": 38223872,
+  "summary": "predictions=69206016 vocabulary=35 contexts=127 bytes=5908"
+}

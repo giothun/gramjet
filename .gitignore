@@ -1,0 +1,7 @@
+/target
+*.ngm
+*.ngs
+*.ngg
+__pycache__/
+*.pyc
+.DS_Store

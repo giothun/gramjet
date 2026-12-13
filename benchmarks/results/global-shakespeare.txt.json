@@ -1,0 +1,87 @@
+{
+  "platform": "Darwin-25.2.0-arm64-arm-64bit-Mach-O",
+  "test_sha256": "febab3b10a7b3608d70417f68e5a7c3a5f3aa19a59ecbba2e15265ecf31c2879",
+  "passes": 7,
+  "results": {
+    "automaton": {
+      "tokens": 1093150,
+      "perplexity": 534.9544648655893,
+      "ns_per_token": 27.393,
+      "tokens_s": 36505056,
+      "counters": {
+        "instructions_per_token": 179.053,
+        "cycles_per_token": 105.659,
+        "ipc": 1.695
+      },
+      "bytes": 12024314,
+      "trials_ns": [
+        29.59,
+        27.016,
+        27.393
+      ]
+    },
+    "global": {
+      "tokens": 1093150,
+      "perplexity": 534.9544648655893,
+      "ns_per_token": 14.339,
+      "tokens_s": 69741774,
+      "counters": {
+        "instructions_per_token": 241.647,
+        "cycles_per_token": 56.674,
+        "ipc": 4.264
+      },
+      "bytes": 13406406,
+      "trials_ns": [
+        13.787,
+        15.308,
+        14.339
+      ]
+    },
+    "global_no_prefetch": {
+      "tokens": 1093150,
+      "perplexity": 534.9544648655893,
+      "ns_per_token": 14.526,
+      "tokens_s": 68841595,
+      "counters": {
+        "instructions_per_token": 229.984,
+        "cycles_per_token": 55.482,
+        "ipc": 4.145
+      },
+      "bytes": 13406406,
+      "trials_ns": [
+        15.435,
+        14.526,
+        12.49
+      ]
+    },
+    "global_q16": {
+      "tokens": 1093150,
+      "perplexity": 534.9111190853546,
+      "ns_per_token": 14.583,
+      "tokens_s": 68570800,
+      "counters": {
+        "instructions_per_token": 262.857,
+        "cycles_per_token": 52.539,
+        "ipc": 5.003
+      },
+      "bytes": 10747846,
+      "trials_ns": [
+        14.408,
+        14.583,
+        14.595
+      ]
+    },
+    "kenlm_probing": {
+      "tokens": 1093150,
+      "perplexity": 534.954443914,
+      "ns_per_token": 17.9579270914,
+      "tokens_s": 55685714,
+      "bytes": 12834633,
+      "trials_ns": [
+        17.8092366098,
+        18.0739148333,
+        17.9579270914
+      ]
+    }
+  }
+}

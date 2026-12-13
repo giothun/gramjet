@@ -1,0 +1,75 @@
+{
+  "platform": "Darwin-25.2.0-arm64-arm-64bit-Mach-O",
+  "corpus_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "repeat": 50,
+  "order": 5,
+  "training": {
+    "1": {
+      "seconds": 0.041872791000059806,
+      "peak_bytes": 20070400,
+      "runs": 3
+    },
+    "4": {
+      "seconds": 0.037276916998962406,
+      "peak_bytes": 20299776,
+      "runs": 3
+    }
+  },
+  "scoring": {
+    "base": {
+      "bytes": 6191654,
+      "cli_s": 0.08533804200123996,
+      "cli_peak_bytes": 8732672,
+      "load_s": 0.003178959,
+      "text_tokens_s": 14412251,
+      "id_tokens_s": 23654130,
+      "batch_id_tokens_s": null,
+      "tokens": 1093150,
+      "oov": 103300,
+      "perplexity": 534.9544813056729
+    },
+    "sorted-f32": {
+      "compile_s": 0.038979000000836095,
+      "compile_peak_bytes": 21676032,
+      "bytes": 11583638,
+      "cli_s": 0.06492395900204428,
+      "cli_peak_bytes": 13729792,
+      "load_s": 0.004406292,
+      "text_tokens_s": 19339573,
+      "id_tokens_s": 31859426,
+      "batch_id_tokens_s": 37600772,
+      "tokens": 1093150,
+      "oov": 103300,
+      "perplexity": 534.9544648655893
+    },
+    "probing-f32": {
+      "compile_s": 0.040887375002057524,
+      "compile_peak_bytes": 22134784,
+      "bytes": 12024314,
+      "cli_s": 0.061772207998728845,
+      "cli_peak_bytes": 14155776,
+      "load_s": 0.004685417,
+      "text_tokens_s": 20562588,
+      "id_tokens_s": 43130085,
+      "batch_id_tokens_s": 46040211,
+      "tokens": 1093150,
+      "oov": 103300,
+      "perplexity": 534.9544648655893
+    },
+    "probing-q16": {
+      "compile_s": 0.039355666001938516,
+      "compile_peak_bytes": 20152320,
+      "bytes": 10083428,
+      "cli_s": 0.061522541000158526,
+      "cli_peak_bytes": 12222464,
+      "load_s": 0.004033708,
+      "text_tokens_s": 20206644,
+      "id_tokens_s": 42627490,
+      "batch_id_tokens_s": 45114552,
+      "tokens": 1093150,
+      "oov": 103300,
+      "perplexity": 534.9111190853546
+    }
+  },
+  "snapshot_sha256": "50c811bf59d9618c3981ee3457b3038e37ace6e97fa91041d6c3189fa9ca55ea"
+}
